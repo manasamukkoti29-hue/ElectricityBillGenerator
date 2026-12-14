@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroBill - Electricity Billing System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">⚡ ElectroBill</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#generate">Generate Bill</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Electricity Bill Generator</h1>
+        <p>Simple, Fast and Reliable Electricity Billing System</p>
+        <a href="#generate" class="btn">Generate Your Bill</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Our System</h2>
+    <p>
+        ElectroBill is an electricity billing system that
+        calculates electricity charges based on meter readings.
+        It provides an easy way to generate and print electricity bills.
+    </p>
+</section>
+
+<section class="form-section" id="generate">
+    <h2>Generate Electricity Bill</h2>
+
+    <form action="/generate" method="POST">
+
+        <label>Consumer ID</label>
+        <input type="text" name="consumerId"
+               placeholder="Enter Consumer ID" required>
+
+        <label>Consumer Name</label>
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+
+        <label>Address</label>
+        <textarea name="address"
+                  placeholder="Enter your address" required></textarea>
+
+        <label>Previous Meter Reading</label>
+        <input type="number" name="previousReading"
+               min="0" step="1" required>
+
+        <label>Current Meter Reading</label>
+        <input type="number" name="currentReading"
+               min="0" step="1" required>
+
+        <button type="submit">Generate Bill</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 ElectroBill | Electricity Billing System</p>
+</footer>
+
+</body>
+</html>
